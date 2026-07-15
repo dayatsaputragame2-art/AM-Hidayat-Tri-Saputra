@@ -1,0 +1,6 @@
+{
+  "name": "Code Red RS Leimena",
+  "description": "Aplikasi Simulasi & Panduan Mandiri Protokol Kebakaran Code Red RSUP dr. J. Leimena Ambon",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
